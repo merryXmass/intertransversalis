@@ -1,0 +1,25 @@
+{
+    "name": "Steve Brown",
+    "age": 28,
+    "address": {
+        "street": "Gonzalez Ways",
+        "city": "Emilychester",
+        "state": "Oregon",
+        "zip": "32060"
+    },
+    "contact": {
+        "phone": "433.255.2128x169",
+        "servicePhone": "800732051"
+    },
+    "birthday": "1997-17-08",
+    "ip": "132.96.42.237",
+    "foo": "bar",
+    "profile": {
+        "about": "Health develop also moment natural interest little. Friend hear month official. Keep employee quickly resource occur.\nLeader energy wide note north national. Bank human test chair man risk them.",
+        "bio": "Story player determine call western than drive. Again live stop next build choose rule. Usually water cold wonder face your."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
