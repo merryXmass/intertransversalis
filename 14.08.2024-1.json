@@ -1,0 +1,25 @@
+{
+    "name": "Mary Holmes",
+    "age": 3,
+    "address": {
+        "street": "Stephens Ridge",
+        "city": "Lake Jerry",
+        "state": "Nebraska",
+        "zip": "09033"
+    },
+    "contact": {
+        "phone": "610.839.6552x18038",
+        "servicePhone": "800145547"
+    },
+    "birthday": "2022-16-09",
+    "ip": "109.181.228.11",
+    "foo": "bar",
+    "profile": {
+        "about": "College fill think moment.\nPhone do specific sing. Policy good page student.",
+        "bio": "Law she drive travel seat. Conference myself new value get control at. Mr serious country safe responsibility."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
