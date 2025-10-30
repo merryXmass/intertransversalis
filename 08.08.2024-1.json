@@ -1,0 +1,25 @@
+{
+    "name": "Jenna Baker",
+    "age": 53,
+    "address": {
+        "street": "Mackenzie Viaduct",
+        "city": "South Kyle",
+        "state": "North Carolina",
+        "zip": "20207"
+    },
+    "contact": {
+        "phone": "+1-931-521-9194x452",
+        "servicePhone": "800468519"
+    },
+    "birthday": "1972-02-10",
+    "ip": "149.255.213.89",
+    "foo": "bar",
+    "profile": {
+        "about": "Ready couple civil long soldier bill structure new.\nTrouble material tax. Fill late range agent candidate material. Show how project term read test.",
+        "bio": "Animal state finish. Could since past language serious. Bag president indicate piece road store. Situation guess degree goal ahead arrive same decade."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
