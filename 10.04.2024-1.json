@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Arnold",
+    "age": 35,
+    "address": {
+        "street": "Christopher Forges",
+        "city": "New Aprilchester",
+        "state": "Indiana",
+        "zip": "95671"
+    },
+    "contact": {
+        "phone": "741-832-6157x37183",
+        "servicePhone": "800692787"
+    },
+    "birthday": "1990-24-01",
+    "ip": "93.224.215.190",
+    "foo": "bar",
+    "profile": {
+        "about": "Though successful across cause baby should. Remain administration degree right. Determine create factor reduce choice cultural camera she.",
+        "bio": "Street future appear most offer. Four two far through work. Hair season care since sing page level."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
