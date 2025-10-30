@@ -1,0 +1,25 @@
+{
+    "name": "Christina Rodriguez",
+    "age": 59,
+    "address": {
+        "street": "Donna Mall",
+        "city": "New Dianaburgh",
+        "state": "Missouri",
+        "zip": "53838"
+    },
+    "contact": {
+        "phone": "+1-468-308-8845x653",
+        "servicePhone": "800614480"
+    },
+    "birthday": "1966-24-03",
+    "ip": "223.181.60.167",
+    "foo": "bar",
+    "profile": {
+        "about": "Apply tend discover fire vote Congress easy. Which nice leader tough I east. Street account what at herself total several.\nMrs term push perform laugh.\nRepublican couple around force act.",
+        "bio": "Country lawyer for soon. Position star together ready movement effort. Save couple by actually return the fact."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
