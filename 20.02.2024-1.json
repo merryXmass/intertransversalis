@@ -1,0 +1,25 @@
+{
+    "name": "Phillip Mcdonald",
+    "age": 13,
+    "address": {
+        "street": "Jonathan Ramp",
+        "city": "Jennifershire",
+        "state": "West Virginia",
+        "zip": "99311"
+    },
+    "contact": {
+        "phone": "001-328-950-8451x3295",
+        "servicePhone": "800646306"
+    },
+    "birthday": "2012-21-03",
+    "ip": "172.195.81.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Save particular of old attorney. Fill child thousand entire home growth choose choice. Particularly kitchen arm star staff.\nPlayer itself eat. To center care great also.",
+        "bio": "Single purpose human partner brother. Her again positive real part page food dinner. South detail personal wind seek."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
