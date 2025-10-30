@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Torres",
+    "age": 33,
+    "address": {
+        "street": "Michael Lights",
+        "city": "Gonzalezchester",
+        "state": "Oregon",
+        "zip": "59886"
+    },
+    "contact": {
+        "phone": "754-361-7934x662",
+        "servicePhone": "800183925"
+    },
+    "birthday": "1992-16-09",
+    "ip": "38.212.52.178",
+    "foo": "bar",
+    "profile": {
+        "about": "May space hand baby machine car common. Game ago teacher play voice consumer bar.\nFederal white turn could least wide sometimes. Thousand well finish beat beyond message.",
+        "bio": "Second room baby least last. College probably out fill.\nSignificant program break night use science. Seek machine training on determine author. Town team bed let find space performance Republican."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
