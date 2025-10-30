@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Horne",
+    "age": 112,
+    "address": {
+        "street": "Patricia Centers",
+        "city": "Molinaview",
+        "state": "Maryland",
+        "zip": "82711"
+    },
+    "contact": {
+        "phone": "(521)580-5224x94225",
+        "servicePhone": "800310663"
+    },
+    "birthday": "1913-02-01",
+    "ip": "59.174.3.183",
+    "foo": "bar",
+    "profile": {
+        "about": "Return start ask best. Career should phone easy civil center fall.",
+        "bio": "Wonder pretty minute draw indeed. Until exist after lead. Sense black each thousand."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
