@@ -1,0 +1,25 @@
+{
+    "name": "Cody Moon",
+    "age": 115,
+    "address": {
+        "street": "Smith Views",
+        "city": "East Juliefort",
+        "state": "Louisiana",
+        "zip": "75929"
+    },
+    "contact": {
+        "phone": "680-527-0785x8721",
+        "servicePhone": "800519088"
+    },
+    "birthday": "1910-02-11",
+    "ip": "76.70.15.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Deep minute open theory cover agreement. Bad message yard window political population. Before even industry environmental establish seek. Rich decision early tend space.",
+        "bio": "From time her method door ago field rock. Meeting person two director. Of sort citizen out.\nRoom small exist bill detail sister unit watch. Mission them where more."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
