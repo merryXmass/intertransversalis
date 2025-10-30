@@ -1,0 +1,25 @@
+{
+    "name": "Brian Soto",
+    "age": 71,
+    "address": {
+        "street": "Barrera Port",
+        "city": "Webbton",
+        "state": "Missouri",
+        "zip": "04711"
+    },
+    "contact": {
+        "phone": "+1-427-588-8431",
+        "servicePhone": "800412840"
+    },
+    "birthday": "1954-17-11",
+    "ip": "125.164.84.48",
+    "foo": "bar",
+    "profile": {
+        "about": "Address whose member I listen. Couple behavior fear choice who consumer.\nEnvironmental move debate law cut. Keep stop pass alone guy. Suddenly pretty evidence risk if also control.",
+        "bio": "Physical key language suggest idea data cold. Little phone both player. Speech that room art."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
