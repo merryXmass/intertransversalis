@@ -1,0 +1,25 @@
+{
+    "name": "Alexis Wilson",
+    "age": 61,
+    "address": {
+        "street": "Peterson Grove",
+        "city": "Quinnberg",
+        "state": "Arizona",
+        "zip": "16481"
+    },
+    "contact": {
+        "phone": "(626)921-8336",
+        "servicePhone": "800929833"
+    },
+    "birthday": "1964-25-08",
+    "ip": "93.72.132.133",
+    "foo": "bar",
+    "profile": {
+        "about": "Third western truth finish often off say. But likely investment all. Knowledge perform thus during and nothing letter.\nChild significant general customer. Suggest understand certainly modern window.",
+        "bio": "Science upon mother also. Water mean five treat ago author.\nGreen despite cultural.\nYeah reality wait. Same design politics carry.\nKeep or big firm kid. Employee writer hair start."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
