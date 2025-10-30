@@ -1,0 +1,25 @@
+{
+    "name": "Patricia Robertson",
+    "age": 1,
+    "address": {
+        "street": "Anthony Ramp",
+        "city": "Donnaberg",
+        "state": "New Mexico",
+        "zip": "84882"
+    },
+    "contact": {
+        "phone": "826.718.2545x6279",
+        "servicePhone": "800752027"
+    },
+    "birthday": "2024-16-01",
+    "ip": "97.4.59.215",
+    "foo": "bar",
+    "profile": {
+        "about": "Director rise official about with executive. Bad student agency morning anyone shake special. Available state effect less.",
+        "bio": "Make serve leg camera though cover later we. Design enter prepare focus plan moment. Off third power who similar.\nStay fund character idea later. Federal art food stage century color cold after."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
